@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-27T12:21:44+00:00",
+ "genere_le": "2026-11-28T11:46:42+00:00",
  "modele_version": "logit-iso-1.0",
  "produits": {
   "e10": {
@@ -492,14 +492,14 @@
        "n": 652
       },
       {
-       "annonce": 0.578,
-       "observe": 0.697,
-       "n": 208
+       "annonce": 0.577,
+       "observe": 0.7,
+       "n": 207
       },
       {
        "annonce": 0.715,
-       "observe": 0.7,
-       "n": 110
+       "observe": 0.694,
+       "n": 111
       }
      ],
      "par_annee": [
@@ -645,7 +645,7 @@
       },
       {
        "annee": 2026,
-       "gain_pct": 20.7,
+       "gain_pct": 20.8,
        "changements": 66
       }
      ]
@@ -657,7 +657,7 @@
      ],
      "jours_incertains": 2429,
      "changements_reels": 746,
-     "brier_modele": 0.3659,
+     "brier_modele": 0.3658,
      "brier_naif": 0.6142,
      "brier_climatologie": 0.4721,
      "gain_vs_climatologie_pct": 22.5,
@@ -734,7 +734,7 @@
       },
       {
        "annee": 2026,
-       "gain_pct": 30.1,
+       "gain_pct": 30.2,
        "changements": 128
       }
      ]
@@ -766,8 +766,8 @@
       },
       {
        "annonce": 0.179,
-       "observe": 0.23,
-       "n": 1263
+       "observe": 0.229,
+       "n": 1264
       },
       {
        "annonce": 0.387,
@@ -775,9 +775,9 @@
        "n": 563
       },
       {
-       "annonce": 0.559,
-       "observe": 0.628,
-       "n": 250
+       "annonce": 0.56,
+       "observe": 0.631,
+       "n": 249
       },
       {
        "annonce": 0.822,
@@ -823,7 +823,7 @@
       },
       {
        "annee": 2026,
-       "gain_pct": 32.6,
+       "gain_pct": 32.7,
        "changements": 180
       }
      ]
@@ -843,11 +843,11 @@
   }
  },
  "direct": {
-  "evaluees": 331,
+  "evaluees": 337,
   "suffisant": true,
-  "scenario_juste_pct": 77.3,
-  "brier": 0.3669,
-  "brier_naif": 0.6163
+  "scenario_juste_pct": 77.7,
+  "brier": 0.3607,
+  "brier_naif": 0.6053
  },
  "lien_marche": {
   "e10": {
