@@ -1,0 +1,307 @@
+{
+ "date": "2026-11-29",
+ "genere_le": "2026-11-29T11:57:24+00:00",
+ "en_retard": true,
+ "prix": {
+  "e10": {
+   "nom": "Essence 95 E10",
+   "prix": 1.782,
+   "depuis": "2026-11-24",
+   "prochain": null
+  },
+  "e98": {
+   "nom": "Essence 98 E5",
+   "prix": 1.874,
+   "depuis": "2026-11-24",
+   "prochain": null
+  },
+  "b7": {
+   "nom": "Diesel B7",
+   "prix": 2.241,
+   "depuis": "2026-11-28",
+   "prochain": null
+  }
+ },
+ "previsions": [
+  {
+   "emise_le": "2026-11-29T11:57:18+00:00",
+   "produit": "e10",
+   "horizon": 1,
+   "date_cible": "2026-11-30",
+   "prix_reference": 1.782,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (dimanche 29 novembre : dimanche). Le prix restera 1,782 €/L."
+  },
+  {
+   "emise_le": "2026-11-29T11:57:18+00:00",
+   "produit": "e10",
+   "horizon": 2,
+   "date_cible": "2026-12-01",
+   "prix_reference": 1.782,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.0684,
+   "p_stable": 0.8799,
+   "p_hausse": 0.0517,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0261,
+   "confiance": 0.8799,
+   "explication": "Depuis le dernier changement (mardi 24 novembre), la cotation essence RBOB New York convertie en euros a varié de −1,3 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (88 %). Risque de baisse : 7 %."
+  },
+  {
+   "emise_le": "2026-11-29T11:57:18+00:00",
+   "produit": "e10",
+   "horizon": 3,
+   "date_cible": "2026-12-02",
+   "prix_reference": 1.782,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.1952,
+   "p_stable": 0.7122,
+   "p_hausse": 0.0926,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0263,
+   "intervalle_haut": 0.0011,
+   "amplitude": 0.0269,
+   "confiance": 0.7122,
+   "explication": "Depuis le dernier changement (mardi 24 novembre), la cotation essence RBOB New York convertie en euros a varié de −1,3 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (71 %). Risque de baisse : 20 %."
+  },
+  {
+   "emise_le": "2026-11-29T11:57:18+00:00",
+   "produit": "e98",
+   "horizon": 1,
+   "date_cible": "2026-11-30",
+   "prix_reference": 1.874,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (dimanche 29 novembre : dimanche). Le prix restera 1,874 €/L."
+  },
+  {
+   "emise_le": "2026-11-29T11:57:18+00:00",
+   "produit": "e98",
+   "horizon": 2,
+   "date_cible": "2026-12-01",
+   "prix_reference": 1.874,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.0851,
+   "p_stable": 0.8736,
+   "p_hausse": 0.0413,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0279,
+   "confiance": 0.8736,
+   "explication": "Depuis le dernier changement (mardi 24 novembre), la cotation essence RBOB New York convertie en euros a varié de −1,3 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (87 %). Risque de baisse : 9 %."
+  },
+  {
+   "emise_le": "2026-11-29T11:57:18+00:00",
+   "produit": "e98",
+   "horizon": 3,
+   "date_cible": "2026-12-02",
+   "prix_reference": 1.874,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.2128,
+   "p_stable": 0.713,
+   "p_hausse": 0.0742,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0308,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0289,
+   "confiance": 0.713,
+   "explication": "Depuis le dernier changement (mardi 24 novembre), la cotation essence RBOB New York convertie en euros a varié de −1,3 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (71 %). Risque de baisse : 21 %."
+  },
+  {
+   "emise_le": "2026-11-29T11:57:18+00:00",
+   "produit": "b7",
+   "horizon": 1,
+   "date_cible": "2026-11-30",
+   "prix_reference": 2.241,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (dimanche 29 novembre : dimanche). Le prix restera 2,241 €/L."
+  },
+  {
+   "emise_le": "2026-11-29T11:57:18+00:00",
+   "produit": "b7",
+   "horizon": 2,
+   "date_cible": "2026-12-01",
+   "prix_reference": 2.241,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.0939,
+   "p_stable": 0.815,
+   "p_hausse": 0.0911,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0226,
+   "confiance": 0.815,
+   "explication": "Depuis le dernier changement (samedi 28 novembre), la cotation diesel/fioul New York convertie en euros a varié de −0,8 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (82 %). Risque de baisse : 9 %."
+  },
+  {
+   "emise_le": "2026-11-29T11:57:18+00:00",
+   "produit": "b7",
+   "horizon": 3,
+   "date_cible": "2026-12-02",
+   "prix_reference": 2.241,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.2546,
+   "p_stable": 0.6358,
+   "p_hausse": 0.1096,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0318,
+   "intervalle_haut": 0.011,
+   "amplitude": 0.0238,
+   "confiance": 0.6358,
+   "explication": "Depuis le dernier changement (samedi 28 novembre), la cotation diesel/fioul New York convertie en euros a varié de −0,8 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (64 %). Risque de baisse : 25 %."
+  }
+ ],
+ "marche": [
+  {
+   "serie": "brent",
+   "nom": "Brent (baril)",
+   "unite": "USD/bbl",
+   "valeur": 90.84,
+   "date": "2026-11-27",
+   "precedent": 94.61,
+   "date_precedent": "2026-11-25",
+   "variation_pct": -3.98
+  },
+  {
+   "serie": "ho",
+   "nom": "Gasoil New York",
+   "unite": "USD/gal",
+   "valeur": 3.6752,
+   "date": "2026-11-27",
+   "precedent": 3.7025,
+   "date_precedent": "2026-11-25",
+   "variation_pct": -0.74
+  },
+  {
+   "serie": "rbob",
+   "nom": "Essence New York",
+   "unite": "USD/gal",
+   "valeur": 2.443,
+   "date": "2026-11-27",
+   "precedent": 2.4423,
+   "date_precedent": "2026-11-25",
+   "variation_pct": 0.03
+  },
+  {
+   "serie": "eurusd",
+   "nom": "Euro en dollars",
+   "unite": "USD",
+   "valeur": 1.0957,
+   "date": "2026-11-27",
+   "precedent": 1.0975,
+   "date_precedent": "2026-11-26",
+   "variation_pct": -0.16
+  }
+ ],
+ "actualites": [
+  {
+   "titre": "Le prix du pétrole Brent a baissé d’environ 20 % depuis la fin du mois d’octobre, atteignant 95,44 dollars le baril",
+   "media": "Informat.ro",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd0FYb090ZFlmbThOLW02bnFwMm1QNnZxbk13NXl5QnlkazA1WktidGU1UnZhWXFkMmJUM1Z1ZW00ejltN3hEMlpNV3M0UHBuVHZIQ09aMnM5ZG54RVpfVk1hazJuS0JiUUFDNVB2NjBnY2hqeml1cWoyWlNUdDJsMC1tcnUxQkF1bnE5Yk93eERVNmx1QkxwbGtkNW9PNl9KdHdPNV9sUQ?oc=5",
+   "publie_le": "2026-11-29T09:55+00:00",
+   "mots_cles": [
+    "brent",
+    "baril",
+    "petrole"
+   ]
+  },
+  {
+   "titre": "L’Organisation des pays exportateurs de pétrole et ses alliés (OPEP+) devrait maintenir sa production pétrolière inchangée, alors que la guerre en Iran et les divergences sur les capacités persistent",
+   "media": "Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd0ZXU2tIeEl6R3dQUXBRWWZtUVZXeEJsU2FYMXoyRzhsYmV1ME1oY0duUHVweTVETEFQWG5UNE9RUlNEZEVIOHlGcXF4MHhzZzdaRkZTU0lTbklLYlUxMXdIQ2tmRU4weUtnNGJ5SlE4d0N5bk9RdW1mLThJeUhId1NWR0RrWlpzT3lNd28tWHpaaDBVcmNtTlBKT2FsUmxHanJhRG1LbXk4XzBzakYzSmhaOGVVWS1HRUFDYmRTa2w1RVBrbDFPSmQ3ZWJ3OUhFb21DY1VWcFFaMkhMWll6OEdqYzNtYnJTLUplUA?oc=5",
+   "publie_le": "2026-11-29T08:26+00:00",
+   "mots_cles": [
+    "opep",
+    "petrole",
+    "petrolier"
+   ]
+  },
+  {
+   "titre": "RDC : Kinshasa signe un accord avec la raffinerie Dangote pour diversifier son approvisionnement en carburants",
+   "media": "Actualite.cd",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ1Z0Wk5nTFUxRzZNc243TUR2a2R4V2ZKSWlNMHF1UjYxV2NLRDBHc3ZvSnRqdmNFTGdhNkUxMmRLVkNKa3pGSXdoeU9nejdJZ01BSW1tSk9EZXZWQldjRjNoVUI2eW9YM3JVNlV0dm1SVlJ3QWN3NGxDT0ZIdVVxWk5uQWpfcHpmeXdDdHphTW8taVNaWGI2OGxodnEtWjFrN25iUml4dUZBcnN5?oc=5",
+   "publie_le": "2026-11-28T19:52+00:00",
+   "mots_cles": [
+    "carburant",
+    "raffiner"
+   ]
+  },
+  {
+   "titre": "L'Irak porte ses exportations de pétrole à 3,6 millions de barils par jour et souhaite renforcer son influence au sein de l'OPEP",
+   "media": "Business AM",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1pKUzRVS1V4Yl9hSDZYSWZyNjZrTzRTaXRyelcyVXF3Sy00TzRNYVBySnZua25fZnV2eHVLcHU0Q1hWcHRNeldqb3Q4VmVyUHctTjVuSVZMR0ZyR3J0djNWS1QwQ3E0YlFBNVJhcmRzNE5WaEJoTWxnTHI3cTY2MmlkdExreXBQQmNKVU51Q0Q2WFptN1JBWjVRc3hES1E?oc=5",
+   "publie_le": "2026-11-28T10:14+00:00",
+   "mots_cles": [
+    "opep",
+    "baril",
+    "petrole"
+   ]
+  },
+  {
+   "titre": "Pétrole : frappes houthies et OPEP+, le Brent reprend 6,10 %",
+   "media": "Prix du baril",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONTAzbThNYVkxTkNQRS15NkRlVFRhbGVqYXdFZHhuUkc3a05XTllFejBEMFBlWVZVQ1NvekpxUFpXWnBDVXB3VzlxWmcwakQ1ai1YcWFJdDBwWHJLXzVIdEJWRGZkV2JFNXB5X2NrZUVQd0lEUExWUWVYY1cxdkJOZml2WWZYTlB2VER0TnNRMFUtRTlVeHJrMl96V2tMTGozTUlOYw?oc=5",
+   "publie_le": "2026-11-28T06:25+00:00",
+   "mots_cles": [
+    "brent",
+    "opep",
+    "petrole"
+   ]
+  }
+ ],
+ "actualites_erreur": "",
+ "actualites_source": "Google News (édition Belgique, français), sélection automatique par mots-clés"
+}
