@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-10",
+ "genere_le": "2026-12-10T05:11:55+00:00",
+ "en_retard": false,
+ "prix": {
+  "e10": {
+   "nom": "Essence 95 E10",
+   "prix": 1.799,
+   "depuis": "2026-12-10",
+   "prochain": null
+  },
+  "e98": {
+   "nom": "Essence 98 E5",
+   "prix": 1.865,
+   "depuis": "2026-12-10",
+   "prochain": null
+  },
+  "b7": {
+   "nom": "Diesel B7",
+   "prix": 2.139,
+   "depuis": "2026-12-08",
+   "prochain": null
+  }
+ },
+ "previsions": [
+  {
+   "emise_le": "2026-12-10T05:11:52+00:00",
+   "produit": "e10",
+   "horizon": 1,
+   "date_cible": "2026-12-11",
+   "prix_reference": 1.799,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.0272,
+   "p_stable": 0.9456,
+   "p_hausse": 0.0272,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0193,
+   "confiance": 0.9456,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −0,1 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (95 %). Risque de baisse : 3 %."
+  },
+  {
+   "emise_le": "2026-12-10T05:11:52+00:00",
+   "produit": "e10",
+   "horizon": 2,
+   "date_cible": "2026-12-12",
+   "prix_reference": 1.799,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.0641,
+   "p_stable": 0.8789,
+   "p_hausse": 0.057,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0208,
+   "confiance": 0.8789,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −0,1 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (88 %). Risque de baisse : 6 %."
+  },
+  {
+   "emise_le": "2026-12-10T05:11:52+00:00",
+   "produit": "e10",
+   "horizon": 3,
+   "date_cible": "2026-12-13",
+   "prix_reference": 1.799,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.0644,
+   "p_stable": 0.8741,
+   "p_hausse": 0.0615,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0217,
+   "confiance": 0.8741,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −0,1 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (87 %). Risque de baisse : 6 %."
+  },
+  {
+   "emise_le": "2026-12-10T05:11:52+00:00",
+   "produit": "e98",
+   "horizon": 1,
+   "date_cible": "2026-12-11",
+   "prix_reference": 1.865,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.0262,
+   "p_stable": 0.9518,
+   "p_hausse": 0.0219,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0205,
+   "confiance": 0.9518,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −0,1 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (95 %). Risque de baisse : 3 %."
+  },
+  {
+   "emise_le": "2026-12-10T05:11:52+00:00",
+   "produit": "e98",
+   "horizon": 2,
+   "date_cible": "2026-12-12",
+   "prix_reference": 1.865,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.0732,
+   "p_stable": 0.8725,
+   "p_hausse": 0.0543,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0224,
+   "confiance": 0.8725,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −0,1 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (87 %). Risque de baisse : 7 %."
+  },
+  {
+   "emise_le": "2026-12-10T05:11:52+00:00",
+   "produit": "e98",
+   "horizon": 3,
+   "date_cible": "2026-12-13",
+   "prix_reference": 1.865,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.0695,
+   "p_stable": 0.8761,
+   "p_hausse": 0.0544,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0234,
+   "confiance": 0.8761,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −0,1 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (88 %). Risque de baisse : 7 %."
+  },
+  {
+   "emise_le": "2026-12-10T05:11:52+00:00",
+   "produit": "b7",
+   "horizon": 1,
+   "date_cible": "2026-12-11",
+   "prix_reference": 2.139,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.1463,
+   "p_stable": 0.8274,
+   "p_hausse": 0.0263,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0233,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0351,
+   "confiance": 0.8274,
+   "explication": "Depuis le dernier changement (mardi 8 décembre), la cotation diesel/fioul New York convertie en euros a varié de −2,8 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (83 %). Risque de baisse : 15 %."
+  },
+  {
+   "emise_le": "2026-12-10T05:11:52+00:00",
+   "produit": "b7",
+   "horizon": 2,
+   "date_cible": "2026-12-12",
+   "prix_reference": 2.139,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.3211,
+   "p_stable": 0.6352,
+   "p_hausse": 0.0436,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0497,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0368,
+   "confiance": 0.6352,
+   "explication": "Depuis le dernier changement (mardi 8 décembre), la cotation diesel/fioul New York convertie en euros a varié de −2,8 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (64 %). Risque de baisse : 32 %."
+  },
+  {
+   "emise_le": "2026-12-10T05:11:52+00:00",
+   "produit": "b7",
+   "horizon": 3,
+   "date_cible": "2026-12-13",
+   "prix_reference": 2.139,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.3116,
+   "p_stable": 0.6316,
+   "p_hausse": 0.0569,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0498,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0373,
+   "confiance": 0.6316,
+   "explication": "Depuis le dernier changement (mardi 8 décembre), la cotation diesel/fioul New York convertie en euros a varié de −2,8 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (63 %). Risque de baisse : 31 %."
+  }
+ ],
+ "marche": [
+  {
+   "serie": "brent",
+   "nom": "Brent (baril)",
+   "unite": "USD/bbl",
+   "valeur": 89.7,
+   "date": "2026-12-09",
+   "precedent": 90.75,
+   "date_precedent": "2026-12-08",
+   "variation_pct": -1.16
+  },
+  {
+   "serie": "ho",
+   "nom": "Gasoil New York",
+   "unite": "USD/gal",
+   "valeur": 3.3687,
+   "date": "2026-12-09",
+   "precedent": 3.4046,
+   "date_precedent": "2026-12-08",
+   "variation_pct": -1.05
+  },
+  {
+   "serie": "rbob",
+   "nom": "Essence New York",
+   "unite": "USD/gal",
+   "valeur": 2.4896,
+   "date": "2026-12-09",
+   "precedent": 2.4876,
+   "date_precedent": "2026-12-08",
+   "variation_pct": 0.08
+  },
+  {
+   "serie": "eurusd",
+   "nom": "Euro en dollars",
+   "unite": "USD",
+   "valeur": 1.088,
+   "date": "2026-12-09",
+   "precedent": 1.0846,
+   "date_precedent": "2026-12-08",
+   "variation_pct": 0.31
+  }
+ ],
+ "actualites": [
+  {
+   "titre": "Une filiale de Worley retenue pour un projet norvégien de carburant d’aviation durable électrosynthétique",
+   "media": "Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUzhZT0ZLYXZIUWJqckhvNHV1eEtlbWZ4Snp6YzlGNFI5YUp6WVVMRi14UnBJQ19YS0dtNnp6b0ZvU3o4THMtQ0NFdXVOUGJzTTNLSlYwc09LSnJmTlQtaFZKTzd6MnM3MVBWMWxCUm9haTlxOUM0S3hBZWhReFJJc3YxRlJTT0NETVNVckk4WHA4c04xc3g0V014dUYtbUIwNDNYbGFvVzJKSVl5MGF6ajhSa1Z6cldwNEM2UmR5RmVxTG83U29GSFU2SVhOdkpQUHM0djRMT0hhUXZoRUZIZ2RkV0hFcExiUkFzeVppVkE?oc=5",
+   "publie_le": "2026-12-10T02:02+00:00",
+   "mots_cles": [
+    "carburant"
+   ]
+  },
+  {
+   "titre": "Le contrat de pétrole brut WTI à échéance janvier clôture en baisse de 0,28 dollar, soit 0,3 %, à 82,01 dollars le baril ; le Brent à échéance février était dernièrement annoncé en baisse de 0,88 dollar, soit 1 %, à 89,87 dollars",
+   "media": "Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeEdSMXJSWWg2dUc5c1JNNER6MWxXNnhlWXViVnR0RTQxZDhOcXVoaVRKVXVHeHdhWktiajdBQXZVcWlTX0dsWjFJV05zVjFPZkd1dlQwSzllVzFQQ0ZVUm02UHRNaTBRSzFqWnE5bGZGVkhPaHNySEpCUmxrUlp1cC1Fa1hoXzFYU0NmNk1fRldrMWRpMGVzUUVDbG5KZm5TLTkwZmJqVTdHQllOS2MzczRhYUlVbVUtNzBGQWlqWEpmUUVnV3FYSklBQVdFbURkZDlZZVVGcTF0Q1g0el9OU0VUcUE2bnE4aG1vZ2FR?oc=5",
+   "publie_le": "2026-12-09T19:36+00:00",
+   "mots_cles": [
+    "brent",
+    "baril",
+    "petrole",
+    "wti"
+   ]
+  },
+  {
+   "titre": "L’Inde porte ses achats de pétrole irakien à 3 millions de barils",
+   "media": "Business AM",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2VlY01rSlZyR3RzNFU2Z0g1UDRONmRUaWNENHpQRUVCSXlEZHpDUjR3bjczbzBvb09NOVlNdW4ycHVIcnA1ZlZ4UERWbTFYX1FvRlJHMlM3NTVQcm9BaG55RDJrckRJcmNTY3RrVEFjRXZnakViVlRwWVl4TWNTUlBJaXBkeUZUMTg3YVprdmhZdktP?oc=5",
+   "publie_le": "2026-12-09T18:47+00:00",
+   "mots_cles": [
+    "baril",
+    "petrole"
+   ]
+  },
+  {
+   "titre": "L’Asie centrale a presque réduit de moitié ses importations de diesel russe en novembre après un « accord avec Trump », selon des négociants",
+   "media": "Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY2ZQZzQtdnFDSFdhcWVDeDRHaG9zNmU0bTJHRW5MQ1lwbDh0aS1lbVFuQy1wWGZ5amNoaVpCT3k3YW1pRlZURmpBNDM4ZlAyekV4aWdmb0diZlRwTG1ULVBGV2ZDRkkwMlJPRjcwVGxPczZSa0psU3BheUMzbUtWYXVEMTZ0cU52SEwxWmJvajBsNlFyQ3ZEM01jYWFjMXkzaFRnaUdJT2Y2UFRRVHVhOXhGaHM5NVhhQ2Q1NE42QzlNY0tzcE84bHhCOVM1eXdUcl9pRnhhenlDVGlDeXlTVHM0UkxMb0J5clBVV0ZxVQ?oc=5",
+   "publie_le": "2026-12-09T13:41+00:00",
+   "mots_cles": [
+    "diesel"
+   ]
+  },
+  {
+   "titre": "L’Institut américain du pétrole (API) fait état d’une hausse des stocks hebdomadaires de pétrole brut et de carburants",
+   "media": "Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOVpVQ3ItRzF2am9rbWhsSlc5WkxCN3ZCTGhNM09NM2tJMkZkbllNS2xCRjB3ZnJpUFh6V2RYLW9jdTRPcVl6bGl1X09ucTZ2MzFPODh3c0Z6cjRPT29tSXpQQlg4bmpLY3ZLeWZ5a2NkSm5ac21QaGphX0I1TDNYV3ZyM0lPMVZXdTFTc0l5eUFBNGZpSkxHYVF1dTNVZkpKWW83UEUwcFpveGtiMGpnbEhmaEtOemY3cXQyNHR2bkhJOEw0ZUpqWkxBRUtZSGRjSkt0WU54UHAzLUNkS3dnOWNKYTJqUjhVUFBFUg?oc=5",
+   "publie_le": "2026-12-09T00:31+00:00",
+   "mots_cles": [
+    "carburant",
+    "petrole"
+   ]
+  }
+ ],
+ "actualites_erreur": "",
+ "actualites_source": "Google News (édition Belgique, français), sélection automatique par mots-clés"
+}
