@@ -1,6 +1,6 @@
 [
  {
-  "emise_le": "2026-12-10T05:11:52+00:00",
+  "emise_le": "2026-12-10T18:12:37+00:00",
   "produit": "e10",
   "horizon": 1,
   "date_cible": "2026-12-11",
@@ -20,7 +20,7 @@
   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −0,1 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (95 %). Risque de baisse : 3 %."
  },
  {
-  "emise_le": "2026-12-10T05:11:52+00:00",
+  "emise_le": "2026-12-10T18:12:37+00:00",
   "produit": "e10",
   "horizon": 2,
   "date_cible": "2026-12-12",
@@ -40,7 +40,7 @@
   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −0,1 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (88 %). Risque de baisse : 6 %."
  },
  {
-  "emise_le": "2026-12-10T05:11:52+00:00",
+  "emise_le": "2026-12-10T18:12:37+00:00",
   "produit": "e10",
   "horizon": 3,
   "date_cible": "2026-12-13",
@@ -60,7 +60,7 @@
   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −0,1 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (87 %). Risque de baisse : 6 %."
  },
  {
-  "emise_le": "2026-12-10T05:11:52+00:00",
+  "emise_le": "2026-12-10T18:12:37+00:00",
   "produit": "e98",
   "horizon": 1,
   "date_cible": "2026-12-11",
@@ -80,7 +80,7 @@
   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −0,1 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (95 %). Risque de baisse : 3 %."
  },
  {
-  "emise_le": "2026-12-10T05:11:52+00:00",
+  "emise_le": "2026-12-10T18:12:37+00:00",
   "produit": "e98",
   "horizon": 2,
   "date_cible": "2026-12-12",
@@ -100,7 +100,7 @@
   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −0,1 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (87 %). Risque de baisse : 7 %."
  },
  {
-  "emise_le": "2026-12-10T05:11:52+00:00",
+  "emise_le": "2026-12-10T18:12:37+00:00",
   "produit": "e98",
   "horizon": 3,
   "date_cible": "2026-12-13",
@@ -120,7 +120,7 @@
   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −0,1 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (88 %). Risque de baisse : 7 %."
  },
  {
-  "emise_le": "2026-12-10T05:11:52+00:00",
+  "emise_le": "2026-12-10T18:12:37+00:00",
   "produit": "b7",
   "horizon": 1,
   "date_cible": "2026-12-11",
@@ -140,7 +140,7 @@
   "explication": "Depuis le dernier changement (mardi 8 décembre), la cotation diesel/fioul New York convertie en euros a varié de −2,8 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (83 %). Risque de baisse : 15 %."
  },
  {
-  "emise_le": "2026-12-10T05:11:52+00:00",
+  "emise_le": "2026-12-10T18:12:37+00:00",
   "produit": "b7",
   "horizon": 2,
   "date_cible": "2026-12-12",
@@ -160,7 +160,7 @@
   "explication": "Depuis le dernier changement (mardi 8 décembre), la cotation diesel/fioul New York convertie en euros a varié de −2,8 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (64 %). Risque de baisse : 32 %."
  },
  {
-  "emise_le": "2026-12-10T05:11:52+00:00",
+  "emise_le": "2026-12-10T18:12:37+00:00",
   "produit": "b7",
   "horizon": 3,
   "date_cible": "2026-12-13",
