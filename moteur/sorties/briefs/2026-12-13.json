@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-13",
+ "genere_le": "2026-12-13T17:44:14+00:00",
+ "en_retard": true,
+ "prix": {
+  "e10": {
+   "nom": "Essence 95 E10",
+   "prix": 1.799,
+   "depuis": "2026-12-10",
+   "prochain": null
+  },
+  "e98": {
+   "nom": "Essence 98 E5",
+   "prix": 1.865,
+   "depuis": "2026-12-10",
+   "prochain": null
+  },
+  "b7": {
+   "nom": "Diesel B7",
+   "prix": 2.139,
+   "depuis": "2026-12-08",
+   "prochain": null
+  }
+ },
+ "previsions": [
+  {
+   "emise_le": "2026-12-13T17:44:06+00:00",
+   "produit": "e10",
+   "horizon": 1,
+   "date_cible": "2026-12-14",
+   "prix_reference": 1.799,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (dimanche 13 décembre : dimanche). Le prix restera 1,799 €/L."
+  },
+  {
+   "emise_le": "2026-12-13T17:44:06+00:00",
+   "produit": "e10",
+   "horizon": 2,
+   "date_cible": "2026-12-15",
+   "prix_reference": 1.799,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.2913,
+   "p_stable": 0.6838,
+   "p_hausse": 0.0249,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0429,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0347,
+   "confiance": 0.6838,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −3,0 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (68 %). Risque de baisse : 29 %."
+  },
+  {
+   "emise_le": "2026-12-13T17:44:06+00:00",
+   "produit": "e10",
+   "horizon": 3,
+   "date_cible": "2026-12-16",
+   "prix_reference": 1.799,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.4768,
+   "p_stable": 0.4972,
+   "p_hausse": 0.026,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0519,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0353,
+   "confiance": 0.4972,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −3,0 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (50 %). Risque de baisse : 48 %."
+  },
+  {
+   "emise_le": "2026-12-13T17:44:06+00:00",
+   "produit": "e98",
+   "horizon": 1,
+   "date_cible": "2026-12-14",
+   "prix_reference": 1.865,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (dimanche 13 décembre : dimanche). Le prix restera 1,865 €/L."
+  },
+  {
+   "emise_le": "2026-12-13T17:44:06+00:00",
+   "produit": "e98",
+   "horizon": 2,
+   "date_cible": "2026-12-15",
+   "prix_reference": 1.865,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.2686,
+   "p_stable": 0.7127,
+   "p_hausse": 0.0186,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0444,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0365,
+   "confiance": 0.7127,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −3,0 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (71 %). Risque de baisse : 27 %."
+  },
+  {
+   "emise_le": "2026-12-13T17:44:06+00:00",
+   "produit": "e98",
+   "horizon": 3,
+   "date_cible": "2026-12-16",
+   "prix_reference": 1.865,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.4381,
+   "p_stable": 0.5435,
+   "p_hausse": 0.0184,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0554,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0372,
+   "confiance": 0.5435,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −3,0 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (54 %). Risque de baisse : 44 %."
+  },
+  {
+   "emise_le": "2026-12-13T17:44:06+00:00",
+   "produit": "b7",
+   "horizon": 1,
+   "date_cible": "2026-12-14",
+   "prix_reference": 2.139,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (dimanche 13 décembre : dimanche). Le prix restera 2,139 €/L."
+  },
+  {
+   "emise_le": "2026-12-13T17:44:06+00:00",
+   "produit": "b7",
+   "horizon": 2,
+   "date_cible": "2026-12-15",
+   "prix_reference": 2.139,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.5837,
+   "p_stable": 0.4122,
+   "p_hausse": 0.0041,
+   "scenario": -1,
+   "variation_estimee": -0.0595,
+   "intervalle_bas": -0.0844,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0595,
+   "confiance": 0.5837,
+   "explication": "Depuis le dernier changement (mardi 8 décembre), la cotation diesel/fioul New York convertie en euros a varié de −6,0 c/L. Le SPF ajuste le prix quand cet écart dépasse un seuil : une baisse est le scénario le plus probable (58 %)."
+  },
+  {
+   "emise_le": "2026-12-13T17:44:06+00:00",
+   "produit": "b7",
+   "horizon": 3,
+   "date_cible": "2026-12-16",
+   "prix_reference": 2.139,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.6646,
+   "p_stable": 0.3333,
+   "p_hausse": 0.0021,
+   "scenario": -1,
+   "variation_estimee": -0.0589,
+   "intervalle_bas": -0.0868,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0589,
+   "confiance": 0.6646,
+   "explication": "Depuis le dernier changement (mardi 8 décembre), la cotation diesel/fioul New York convertie en euros a varié de −6,0 c/L. Le SPF ajuste le prix quand cet écart dépasse un seuil : une baisse est le scénario le plus probable (66 %)."
+  }
+ ],
+ "marche": [
+  {
+   "serie": "brent",
+   "nom": "Brent (baril)",
+   "unite": "USD/bbl",
+   "valeur": 83.04,
+   "date": "2026-12-11",
+   "precedent": 90.18,
+   "date_precedent": "2026-12-10",
+   "variation_pct": -7.92
+  },
+  {
+   "serie": "ho",
+   "nom": "Gasoil New York",
+   "unite": "USD/gal",
+   "valeur": 3.2193,
+   "date": "2026-12-11",
+   "precedent": 3.3501,
+   "date_precedent": "2026-12-10",
+   "variation_pct": -3.9
+  },
+  {
+   "serie": "rbob",
+   "nom": "Essence New York",
+   "unite": "USD/gal",
+   "valeur": 2.3574,
+   "date": "2026-12-11",
+   "precedent": 2.4785,
+   "date_precedent": "2026-12-10",
+   "variation_pct": -4.89
+  },
+  {
+   "serie": "eurusd",
+   "nom": "Euro en dollars",
+   "unite": "USD",
+   "valeur": 1.082,
+   "date": "2026-12-11",
+   "precedent": 1.0855,
+   "date_precedent": "2026-12-10",
+   "variation_pct": -0.32
+  }
+ ],
+ "actualites": [
+  {
+   "titre": "Le Start and Stop, une bonne solution pour réduire un peu la consommation de carburant, mais gare aux coûts d’entretien",
+   "media": "Roole Média",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa2hNN0V0MTNLR2RNTmlJZ3JYSF8xSEo4dzlGSGUzd0xhbnZrTVVEY25TZUFaUDFucjI1anE0NG5FbTNhTkVzVjQ3Z0owcmRqMlV2OUlhZjA5SXkwSTFvZlZ6MUZHaGlMNUlLdi1uRTc2R2cxMElpUVpZbzhZYVRDc2Q3SEpQWWt4S2lFUTFXYWtKa0hLYkd4VWVnenZETVFEVnIzeXBMMlduS3ZpcEtLSUpGaWVacVViM05OUzQ1Mm5TN2ZVbThUSGJTNlBubDMwd0RPT3pxZFZadG1nZjRxOEZaMjdYeE54clVkWGMxSXlrUQ?oc=5",
+   "publie_le": "2026-12-13T17:30+00:00",
+   "mots_cles": [
+    "carburant"
+   ]
+  },
+  {
+   "titre": "« Comme un coup de fusil dans la nuque » : les petits patrons obligés de s’adapter face à une crise du carburant qui dure",
+   "media": "Le Figaro",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZmRtSHN6emJHTzVWU0I3R3VRRndKekFrOWl2d1BhS3RxbklQUGdnYUczdUFBUXNJbVU3UDZNY0huY2pYNndoM1NwNXotTkMwemJnTDM5RFNEWG80RlhYTGdoNHh4M3ZCTUctQWdxQ1VsbW52VEFYSHl0ZVI3cC04RU4xTnpyaDAxMUVId0JOWkc5bmNEQ2I4bDdsNXAyOHZFZjlXTTR1SHlHOUFYcHZWWUVWQmtLWXJDTTFMNF9mYWRrdUJhRGdCd0J5amN0NXJKSXk5YTZVeXJrYmVUY3VudWtvSVFick5QdWlSOHhaaVc2UQ?oc=5",
+   "publie_le": "2026-12-13T15:38+00:00",
+   "mots_cles": [
+    "carburant"
+   ]
+  },
+  {
+   "titre": "La compagnie pétrolière azerbaïdjanaise SOCAR et l'américain Apollo signent un accord de 8 milliards de dollars pour financer une raffinerie de pétrole à Sumgait",
+   "media": "Nouvelles d'Arménie en Ligne",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNYThzd1ZEUXB2eTZ4QkYyMWlUclBDcEVZUUtWX3N2V01PUEdpN3RSY19vVnI0VGRwd0stMzNkU3dsT3Z0WjJyZzYyeG14V18tc1lMSXBWbVpsQXRSb2M1am1sM3JjWS1wajlhd2diWUxocWZMWExjZ2lGaWhialItdTExM2V5OHd5bGo3V3NJbjkwdndwMVRmTVhPQW5HUXZDSWJCZTliNXJMT0VCTVB0LU92bmtfX3owSk0tOFlsUU50VHkxVTVwTnlvT3NKaHZfR1huOWZFV1YzT01fS3lfZUtoSFY1a3RuYkI0NGRXVXlVaDFMaEx4WHY2aGZSZVFUdVhnTi1haUNxOXdWaHRKUC03ZTg?oc=5",
+   "publie_le": "2026-12-13T14:54+00:00",
+   "mots_cles": [
+    "raffiner",
+    "petrole",
+    "petrolier"
+   ]
+  },
+  {
+   "titre": "Comment l’eau augmentée est devenue le carburant préféré des sportifs et des sous-hydratés",
+   "media": "Le Monde.fr",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbF9OZWlMR0NxNnhxTmFxa0NOQVU1blV4dEZPQm54WGFmUHVSTmN1WmdVcWdvZDZMaURuZlp1RjNwTTJzNXB0RjY4ZVdUMGxCaGdWNEdmT3hxTTljYktQWHJQcDEwcU1TTHdOMGFlRzExM3QwWkRRZVBFNkNlR2xVUTVsMnpsT2VQVjlrVTZ4c1IzWjF4SEl6SWtlcGJ4ZlFCS2xnRlVSV0lKeXNXb3Zua1ZTejVqTzEySmJrcHhHclhscy1mMWIxamp3WFF6Z3lEZGdQbzN0S3BHc0prMDZVaUhfR1lFU0RwM1haYXEya25CVWM?oc=5",
+   "publie_le": "2026-12-13T05:00+00:00",
+   "mots_cles": [
+    "carburant"
+   ]
+  },
+  {
+   "titre": "Carburants au Liban : le diesel reste 56 % plus cher qu’il y a un an",
+   "media": "Libnanews",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUl91dTJxdFIxQk5jM2hhY0k2Z0ZVWVgya3Z4RHBCdlFpdmtCY01BckxmUDdwZnQwX1FOaG9CTDdfaEZTc0ZKcFBwMVNDSmFHY2JBWEFlNlJhdC05SVNQLTRoN0poZ2Y4YVVpNjIzM0lMbXBuSHczVXpzUWxfbXhWQ3J5dHVwSHNXb3VjN1JQVQ?oc=5",
+   "publie_le": "2026-12-12T16:51+00:00",
+   "mots_cles": [
+    "carburant",
+    "diesel"
+   ]
+  }
+ ],
+ "actualites_erreur": "",
+ "actualites_source": "Google News (édition Belgique, français), sélection automatique par mots-clés"
+}
