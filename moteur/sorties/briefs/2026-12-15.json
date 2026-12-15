@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-15",
+ "genere_le": "2026-12-15T11:36:54+00:00",
+ "en_retard": true,
+ "prix": {
+  "e10": {
+   "nom": "Essence 95 E10",
+   "prix": 1.799,
+   "depuis": "2026-12-10",
+   "prochain": null
+  },
+  "e98": {
+   "nom": "Essence 98 E5",
+   "prix": 1.865,
+   "depuis": "2026-12-10",
+   "prochain": null
+  },
+  "b7": {
+   "nom": "Diesel B7",
+   "prix": 2.066,
+   "depuis": "2026-12-15",
+   "prochain": null
+  }
+ },
+ "previsions": [
+  {
+   "emise_le": "2026-12-15T11:36:49+00:00",
+   "produit": "e10",
+   "horizon": 1,
+   "date_cible": "2026-12-16",
+   "prix_reference": 1.799,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.2208,
+   "p_stable": 0.7692,
+   "p_hausse": 0.0099,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0366,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0343,
+   "confiance": 0.7692,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −3,2 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (77 %). Risque de baisse : 22 %."
+  },
+  {
+   "emise_le": "2026-12-15T11:36:49+00:00",
+   "produit": "e10",
+   "horizon": 2,
+   "date_cible": "2026-12-17",
+   "prix_reference": 1.799,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.4306,
+   "p_stable": 0.5556,
+   "p_hausse": 0.0138,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0503,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0354,
+   "confiance": 0.5556,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −3,2 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (56 %). Risque de baisse : 43 %."
+  },
+  {
+   "emise_le": "2026-12-15T11:36:49+00:00",
+   "produit": "e10",
+   "horizon": 3,
+   "date_cible": "2026-12-18",
+   "prix_reference": 1.799,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.526,
+   "p_stable": 0.4591,
+   "p_hausse": 0.0149,
+   "scenario": -1,
+   "variation_estimee": -0.0359,
+   "intervalle_bas": -0.054,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0359,
+   "confiance": 0.526,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −3,2 c/L. Le SPF ajuste le prix quand cet écart dépasse un seuil : une baisse est le scénario le plus probable (53 %)."
+  },
+  {
+   "emise_le": "2026-12-15T11:36:49+00:00",
+   "produit": "e98",
+   "horizon": 1,
+   "date_cible": "2026-12-16",
+   "prix_reference": 1.865,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.199,
+   "p_stable": 0.7931,
+   "p_hausse": 0.0079,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0359,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0361,
+   "confiance": 0.7931,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −3,2 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (79 %). Risque de baisse : 20 %."
+  },
+  {
+   "emise_le": "2026-12-15T11:36:49+00:00",
+   "produit": "e98",
+   "horizon": 2,
+   "date_cible": "2026-12-17",
+   "prix_reference": 1.865,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.4183,
+   "p_stable": 0.569,
+   "p_hausse": 0.0127,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0544,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0371,
+   "confiance": 0.569,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −3,2 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (57 %). Risque de baisse : 42 %."
+  },
+  {
+   "emise_le": "2026-12-15T11:36:49+00:00",
+   "produit": "e98",
+   "horizon": 3,
+   "date_cible": "2026-12-18",
+   "prix_reference": 1.865,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.5212,
+   "p_stable": 0.4634,
+   "p_hausse": 0.0154,
+   "scenario": -1,
+   "variation_estimee": -0.0379,
+   "intervalle_bas": -0.0592,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0379,
+   "confiance": 0.5212,
+   "explication": "Depuis le dernier changement (jeudi 10 décembre), la cotation essence RBOB New York convertie en euros a varié de −3,2 c/L. Le SPF ajuste le prix quand cet écart dépasse un seuil : une baisse est le scénario le plus probable (52 %)."
+  },
+  {
+   "emise_le": "2026-12-15T11:36:49+00:00",
+   "produit": "b7",
+   "horizon": 1,
+   "date_cible": "2026-12-16",
+   "prix_reference": 2.066,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.0343,
+   "p_stable": 0.8714,
+   "p_hausse": 0.0942,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0218,
+   "confiance": 0.8714,
+   "explication": "Depuis le dernier changement (mardi 15 décembre), la cotation diesel/fioul New York convertie en euros a varié de −1,0 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (87 %). Risque de baisse : 3 %."
+  },
+  {
+   "emise_le": "2026-12-15T11:36:49+00:00",
+   "produit": "b7",
+   "horizon": 2,
+   "date_cible": "2026-12-17",
+   "prix_reference": 2.066,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.071,
+   "p_stable": 0.7568,
+   "p_hausse": 0.1723,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.02,
+   "amplitude": 0.024,
+   "confiance": 0.7568,
+   "explication": "Depuis le dernier changement (mardi 15 décembre), la cotation diesel/fioul New York convertie en euros a varié de −1,0 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (76 %). Risque de baisse : 7 %."
+  },
+  {
+   "emise_le": "2026-12-15T11:36:49+00:00",
+   "produit": "b7",
+   "horizon": 3,
+   "date_cible": "2026-12-18",
+   "prix_reference": 2.066,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.1502,
+   "p_stable": 0.6316,
+   "p_hausse": 0.2182,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": -0.0189,
+   "intervalle_haut": 0.0291,
+   "amplitude": 0.0251,
+   "confiance": 0.6316,
+   "explication": "Depuis le dernier changement (mardi 15 décembre), la cotation diesel/fioul New York convertie en euros a varié de −1,0 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (63 %). Risque de baisse : 15 %."
+  }
+ ],
+ "marche": [
+  {
+   "serie": "brent",
+   "nom": "Brent (baril)",
+   "unite": "USD/bbl",
+   "valeur": 84.78,
+   "date": "2026-12-14",
+   "precedent": 84.77,
+   "date_precedent": "2026-12-11",
+   "variation_pct": 0.01
+  },
+  {
+   "serie": "ho",
+   "nom": "Gasoil New York",
+   "unite": "USD/gal",
+   "valeur": 3.1581,
+   "date": "2026-12-14",
+   "precedent": 3.2193,
+   "date_precedent": "2026-12-11",
+   "variation_pct": -1.9
+  },
+  {
+   "serie": "rbob",
+   "nom": "Essence New York",
+   "unite": "USD/gal",
+   "valeur": 2.3373,
+   "date": "2026-12-14",
+   "precedent": 2.3563,
+   "date_precedent": "2026-12-11",
+   "variation_pct": -0.81
+  },
+  {
+   "serie": "eurusd",
+   "nom": "Euro en dollars",
+   "unite": "USD",
+   "valeur": 1.0754,
+   "date": "2026-12-14",
+   "precedent": 1.082,
+   "date_precedent": "2026-12-11",
+   "variation_pct": -0.61
+  }
+ ],
+ "actualites": [
+  {
+   "titre": "Diesel de retour sous les 2 €/l, les automobilistes se ruent à la pompe",
+   "media": "Auto Moto",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIM1hUTWFvdl9DbDMyQUJtUUNSX2gwYTZQZkN1VmduNmNyMzRkOFVtelpjZ0VEa1I4TmpiRXRRb2gxLUpvQXh0N3ZRR21TVDNybkYyZFVtcnpROFZfT3FBRmFBLWxid1h3aEVuRllUbEdIYTRFdGdF?oc=5",
+   "publie_le": "2026-12-15T11:05+00:00",
+   "mots_cles": [
+    "diesel",
+    "a la pompe"
+   ]
+  },
+  {
+   "titre": "OPEP : La Russie a réduit sa production pétrolière de 218 000 barils par jour en novembre",
+   "media": "وكالة سبأ",
+   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wRDJsTDNGaHpERmt1SGVwZzFhYkR5S2RkZTRlNzk4SEppTllMeGlJVGFrN2tHVHIyYXl0aFlqQVhRV21sQnFORDlJeDRPajQ?oc=5",
+   "publie_le": "2026-12-15T06:58+00:00",
+   "mots_cles": [
+    "opep",
+    "baril",
+    "petrolier"
+   ]
+  },
+  {
+   "titre": "Un pétrolier transportant du diesel russe, réorienté après avoir quitté les États-Unis, va décharger au Brésil, selon les données portuaires",
+   "media": "Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRHNVYUNFajQ2Z1lpQ05HU0QtQUlrelN5WTBNRTBRTGlwNG5FUFI0R3VpM3pmRWFLeGlFZGoxelJMQVEzcjl5UDMwYTdYVEJ1ZTA4dmp3QWFYelRJZGdkSHN3b3V0WTIzczBIZ0s4NGozQ0tKWjEzaUZ0bnRickZsZXY2bUgtOTlpemFUcDF1ZkNhblg3cVNGN2F0enRjc09XSDU0a1N3a2xiSTNySWp5N3REY052RFpyOVh3VWJHamY5VnF0a1BKTndDOUN5UWxNNXdfUkhEak1vSDl0ZkNKNEUzQkdSSEhKUXNfY0NwZw?oc=5",
+   "publie_le": "2026-12-14T20:15+00:00",
+   "mots_cles": [
+    "diesel",
+    "petrolier"
+   ]
+  },
+  {
+   "titre": "À la pompe: Le prix du diesel baisse encore nettement au Luxembourg",
+   "media": "RTL Lëtzebuerg",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVlBTGNYVDlKcG5OaTl5Z1ZIWGRRM1lieUctT0RiemRoQTVyTmNFUHRFYlNjSS1yMExxeTR0RFdmZnpoVmxwdWlxLVNxZjVXalhlLW85Y2MzUWJzcW1Jcmdrbk1IRW40ZUxkTHNTTWxkMFdMM1NmMnVqRE9rc0xIWmt4SktTOXREQWhaRUUzRHlKcFU1bGp5S3RCV0x5NTlkTGdJSTVB?oc=5",
+   "publie_le": "2026-12-14T16:58+00:00",
+   "mots_cles": [
+    "diesel",
+    "a la pompe"
+   ]
+  },
+  {
+   "titre": "Bonne nouvelle pour de nombreux conducteurs : le diesel sera moins cher à la pompe ce mardi",
+   "media": "Sudinfo",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbkQ4Vk1MWFhuU2xfcktvUzlVZHo4bktBWktXRDBOVDA4aUhFelZlSU5pYXdTcV9hTHJRYUxaY19MOUw0UldKMG41NTZoem1rZUE3V3RUWlNkblVUb1ZiT0ZUQTZENGpVcE5EMVdHRGstLXhaMXE3cVd2cDJDT2dHZ1ZfWVFpZXl3LU96dXJjTGM5VXhLa1h5cWdzUm5XaGhCb3VoNW51aUlOb0dlUURaWHZQU2ZlZVJpQWVfVjFUSTNPbk10LWUyZXdR?oc=5",
+   "publie_le": "2026-12-14T08:57+00:00",
+   "mots_cles": [
+    "diesel",
+    "a la pompe"
+   ]
+  }
+ ],
+ "actualites_erreur": "",
+ "actualites_source": "Google News (édition Belgique, français), sélection automatique par mots-clés"
+}
