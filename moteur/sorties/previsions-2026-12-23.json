@@ -1,6 +1,6 @@
 [
  {
-  "emise_le": "2026-12-23T10:00:41+00:00",
+  "emise_le": "2026-12-23T20:06:33+00:00",
   "produit": "e10",
   "horizon": 1,
   "date_cible": "2026-12-24",
@@ -20,7 +20,7 @@
   "explication": "Prix officiel déjà publié par le SPF : 1,808 €/L (+3,8 c/L)."
  },
  {
-  "emise_le": "2026-12-23T10:00:41+00:00",
+  "emise_le": "2026-12-23T20:06:33+00:00",
   "produit": "e10",
   "horizon": 2,
   "date_cible": "2026-12-25",
@@ -40,7 +40,7 @@
   "explication": "Depuis le dernier changement (vendredi 18 décembre), la cotation essence RBOB New York convertie en euros a varié de +2,5 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (57 %). Risque de hausse : 42 %."
  },
  {
-  "emise_le": "2026-12-23T10:00:41+00:00",
+  "emise_le": "2026-12-23T20:06:33+00:00",
   "produit": "e10",
   "horizon": 3,
   "date_cible": "2026-12-26",
@@ -60,7 +60,7 @@
   "explication": "Depuis le dernier changement (vendredi 18 décembre), la cotation essence RBOB New York convertie en euros a varié de +2,5 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (71 %). Risque de hausse : 28 %."
  },
  {
-  "emise_le": "2026-12-23T10:00:41+00:00",
+  "emise_le": "2026-12-23T20:06:33+00:00",
   "produit": "e98",
   "horizon": 1,
   "date_cible": "2026-12-24",
@@ -80,7 +80,7 @@
   "explication": "Prix officiel déjà publié par le SPF : 1,888 €/L (+4,4 c/L)."
  },
  {
-  "emise_le": "2026-12-23T10:00:41+00:00",
+  "emise_le": "2026-12-23T20:06:33+00:00",
   "produit": "e98",
   "horizon": 2,
   "date_cible": "2026-12-25",
@@ -100,7 +100,7 @@
   "explication": "Depuis le dernier changement (vendredi 18 décembre), la cotation essence RBOB New York convertie en euros a varié de +2,5 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (60 %). Risque de hausse : 39 %."
  },
  {
-  "emise_le": "2026-12-23T10:00:41+00:00",
+  "emise_le": "2026-12-23T20:06:33+00:00",
   "produit": "e98",
   "horizon": 3,
   "date_cible": "2026-12-26",
@@ -120,7 +120,7 @@
   "explication": "Depuis le dernier changement (vendredi 18 décembre), la cotation essence RBOB New York convertie en euros a varié de +2,5 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (56 %). Risque de hausse : 42 %."
  },
  {
-  "emise_le": "2026-12-23T10:00:41+00:00",
+  "emise_le": "2026-12-23T20:06:33+00:00",
   "produit": "b7",
   "horizon": 1,
   "date_cible": "2026-12-24",
@@ -140,7 +140,7 @@
   "explication": "Depuis le dernier changement (mercredi 23 décembre), la cotation diesel/fioul New York convertie en euros a varié de +2,5 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (94 %). Risque de hausse : 6 %."
  },
  {
-  "emise_le": "2026-12-23T10:00:41+00:00",
+  "emise_le": "2026-12-23T20:06:33+00:00",
   "produit": "b7",
   "horizon": 2,
   "date_cible": "2026-12-25",
@@ -160,7 +160,7 @@
   "explication": "Depuis le dernier changement (mercredi 23 décembre), la cotation diesel/fioul New York convertie en euros a varié de +2,5 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (81 %). Risque de hausse : 16 %."
  },
  {
-  "emise_le": "2026-12-23T10:00:41+00:00",
+  "emise_le": "2026-12-23T20:06:33+00:00",
   "produit": "b7",
   "horizon": 3,
   "date_cible": "2026-12-26",
