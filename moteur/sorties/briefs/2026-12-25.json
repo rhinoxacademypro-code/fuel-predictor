@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-25",
+ "genere_le": "2026-12-25T10:34:36+00:00",
+ "en_retard": true,
+ "prix": {
+  "e10": {
+   "nom": "Essence 95 E10",
+   "prix": 1.808,
+   "depuis": "2026-12-24",
+   "prochain": null
+  },
+  "e98": {
+   "nom": "Essence 98 E5",
+   "prix": 1.888,
+   "depuis": "2026-12-24",
+   "prochain": null
+  },
+  "b7": {
+   "nom": "Diesel B7",
+   "prix": 2.093,
+   "depuis": "2026-12-23",
+   "prochain": null
+  }
+ },
+ "previsions": [
+  {
+   "emise_le": "2026-12-25T10:34:29+00:00",
+   "produit": "e10",
+   "horizon": 1,
+   "date_cible": "2026-12-26",
+   "prix_reference": 1.808,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (vendredi 25 décembre : Noël). Le prix restera 1,808 €/L."
+  },
+  {
+   "emise_le": "2026-12-25T10:34:29+00:00",
+   "produit": "e10",
+   "horizon": 2,
+   "date_cible": "2026-12-27",
+   "prix_reference": 1.808,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (vendredi 25 décembre : Noël ; samedi 26 décembre : samedi). Le prix restera 1,808 €/L."
+  },
+  {
+   "emise_le": "2026-12-25T10:34:29+00:00",
+   "produit": "e10",
+   "horizon": 3,
+   "date_cible": "2026-12-28",
+   "prix_reference": 1.808,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (vendredi 25 décembre : Noël ; samedi 26 décembre : samedi ; dimanche 27 décembre : dimanche). Le prix restera 1,808 €/L."
+  },
+  {
+   "emise_le": "2026-12-25T10:34:29+00:00",
+   "produit": "e98",
+   "horizon": 1,
+   "date_cible": "2026-12-26",
+   "prix_reference": 1.888,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (vendredi 25 décembre : Noël). Le prix restera 1,888 €/L."
+  },
+  {
+   "emise_le": "2026-12-25T10:34:29+00:00",
+   "produit": "e98",
+   "horizon": 2,
+   "date_cible": "2026-12-27",
+   "prix_reference": 1.888,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (vendredi 25 décembre : Noël ; samedi 26 décembre : samedi). Le prix restera 1,888 €/L."
+  },
+  {
+   "emise_le": "2026-12-25T10:34:29+00:00",
+   "produit": "e98",
+   "horizon": 3,
+   "date_cible": "2026-12-28",
+   "prix_reference": 1.888,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (vendredi 25 décembre : Noël ; samedi 26 décembre : samedi ; dimanche 27 décembre : dimanche). Le prix restera 1,888 €/L."
+  },
+  {
+   "emise_le": "2026-12-25T10:34:29+00:00",
+   "produit": "b7",
+   "horizon": 1,
+   "date_cible": "2026-12-26",
+   "prix_reference": 2.093,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (vendredi 25 décembre : Noël). Le prix restera 2,093 €/L."
+  },
+  {
+   "emise_le": "2026-12-25T10:34:29+00:00",
+   "produit": "b7",
+   "horizon": 2,
+   "date_cible": "2026-12-27",
+   "prix_reference": 2.093,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (vendredi 25 décembre : Noël ; samedi 26 décembre : samedi). Le prix restera 2,093 €/L."
+  },
+  {
+   "emise_le": "2026-12-25T10:34:29+00:00",
+   "produit": "b7",
+   "horizon": 3,
+   "date_cible": "2026-12-28",
+   "prix_reference": 2.093,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (vendredi 25 décembre : Noël ; samedi 26 décembre : samedi ; dimanche 27 décembre : dimanche). Le prix restera 2,093 €/L."
+  }
+ ],
+ "marche": [
+  {
+   "serie": "brent",
+   "nom": "Brent (baril)",
+   "unite": "USD/bbl",
+   "valeur": 90.8,
+   "date": "2026-12-24",
+   "precedent": 90.65,
+   "date_precedent": "2026-12-23",
+   "variation_pct": 0.17
+  },
+  {
+   "serie": "ho",
+   "nom": "Gasoil New York",
+   "unite": "USD/gal",
+   "valeur": 3.16,
+   "date": "2026-12-24",
+   "precedent": 3.2865,
+   "date_precedent": "2026-12-23",
+   "variation_pct": -3.85
+  },
+  {
+   "serie": "rbob",
+   "nom": "Essence New York",
+   "unite": "USD/gal",
+   "valeur": 2.418,
+   "date": "2026-12-24",
+   "precedent": 2.4771,
+   "date_precedent": "2026-12-23",
+   "variation_pct": -2.39
+  },
+  {
+   "serie": "eurusd",
+   "nom": "Euro en dollars",
+   "unite": "USD",
+   "valeur": 1.0695,
+   "date": "2026-12-24",
+   "precedent": 1.0678,
+   "date_precedent": "2026-12-23",
+   "variation_pct": 0.16
+  }
+ ],
+ "actualites": [
+  {
+   "titre": "Prix de l’essence et du diesel aujourd’hui, 25 décembre : faire le plein de carburant dépasse les 80 euros",
+   "media": "Demócrata",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM1hRX3FLOXpFMWlJQmhNck9zdTVZV2wxV2FSRXAzN1dhOUpfVE1LLXZzOWdaWU44WmF4b2dpbng0a3ZlS0dNSmRGZTBheWJEdUJSNXVPQVpReTg1SlM2cE9jNVE4TnNXano4TXJLZHRzUWpKLUl6M08xdjlaRk5lQ3VYS05TR0Rpc1NkTjhJY0ZyYmxSZTVDOWhoZUo2Mk5WdGhia05lQ0dmSzQ3eWRLTlRxYkVFRU1hcDNqUUR4V3RteGgxUWJQY21vd1JiamRqcldXLVVYbljSAd4BQVVfeXFMUFZfTDh4YWk0QXlySUJwaXFlUzc3a2ZmMEI2UDk1N1RzWTNPSDlIX21hYmN2Y0JIeGtPVFdwQUNOd3VTVGE3dGJyRy12RVM5dTRaR1ctcXQwb25zdVVfMVNTX2hkTDFaNWZSRFBWZTZ4dzdVYjRqYVVQdm5OaEdENVZHR0Jja1NRa3gwNWN2TVhZX2FUQ20taEhJOUVSazZxLVRHNDNnN1llMzZOZ1c1TEhYNXR3Mlh1UmlLa1dEaWtFZWI3STFIYlZVS1BiRVUxeGVGSDZncGJHY1BRcW5n?oc=5",
+   "publie_le": "2026-12-25T06:13+00:00",
+   "mots_cles": [
+    "carburant",
+    "diesel",
+    "essence"
+   ]
+  },
+  {
+   "titre": "Un véhicule de société à essence ou au diesel ? À partir de 2027, les salariés belges disposeront d'un revenu net inférieur",
+   "media": "Business AM",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQXExcF93ekI5cGZJNy1zYUlRcVZFS3hUWDhoVVlhZXJqTnJPeFNxcE91SXpwZ2hzVEh6UFF0VmNwd0tMZks4QkcwOW5lTkV4SDhZWGxaWHdsT3J6S3RwSTM2d09VdTY0djRGVVZSdDVBN29pTS1DR3IxOUdkQVVzQldiWFQ0eWhQYjZIN3FUWXNlWlkyOGhvdnVSbU5ua1BrYkp2RWFaWE5KM1BLY0c0SkN4TXVVWTB0RTNWR3BUTGsxNnNwbjRTZEVYRUplUkdlcmdrY0h0ZW5leFU2Z0E?oc=5",
+   "publie_le": "2026-12-24T14:57+00:00",
+   "mots_cles": [
+    "diesel",
+    "essence"
+   ]
+  },
+  {
+   "titre": "Ils ne s’intéressaient pas au carburant : des voleurs dérobent pour plus de 4.000 euros d’accessoires sur un camion à Hamois",
+   "media": "Sudinfo",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNXJlWXVNdUNGNjZiaXlpU0F2SnkyTDBBaEE2Rm1uMW9ZMEZ3SmFpZ0phU05lYVpmdEJPWXhjeXZhRi1RTjBuRVZmUDcxMms0ekhhM1dfZHhhWFVTd01VQzhIaTIxX3pMM1FPSV9maEluYWFmNDk4cFZBWGVCWE1URGtUekZxNGZUWExienNSRjZ4RW85bnNBRGc2cDNfSGZnd0hZS09reGR5SS1BRjNGUXhza2c3RGhNQV9obF83VFpuRHNadE54UQ?oc=5",
+   "publie_le": "2026-12-24T12:00+00:00",
+   "mots_cles": [
+    "carburant"
+   ]
+  },
+  {
+   "titre": "Le pétrole au ralenti, le gazole américain à la pompe sous 5 dollars",
+   "media": "Prix du baril",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaXNwbGw1ODBCRGhHVl93Tll3VE53VVRCNHF2emVFc2VTa0NaaVNPOUNBY2dKZkVYUm14d29OR3FGRnRjYktnd3dGU0M4R1NRcDRmSFdQS2FnNDRoVklNbl9GVFVyRmh6UTBxTmplcktSVFpsWXJwWDcwZkFhVGM4ZU9tTUxSd1lsZkJFQXlLZ3pFLTFiTDRDdlpwS0tfX3RRMGw0d1BpUXpGcUVUVENqdlc1NVJFdw?oc=5",
+   "publie_le": "2026-12-24T11:50+00:00",
+   "mots_cles": [
+    "a la pompe",
+    "petrole"
+   ]
+  },
+  {
+   "titre": "Pétrole : le Sahara Blend algérien en tête des bruts de l’OPEP en 2026",
+   "media": "Maghreb Émergent",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQnBBMnl6a3FGRnctLUxKR1ZHWXphMGdIWWt1XzY2Z0lldE42enJtTllSTWRycVc5b1FXRnB4alhqQUw0czRZYUFrZHV2NmU2Mk1fbUFGUnZMdE41VVBKZ1NFczAzczRONWFhcGlsdGh1ejEyVG9VS29NU0dRU1dpRDlhbVBjTWRkMGpRa2tZeGFEejFzVEdiR2gzTWZLNW5oWEE?oc=5",
+   "publie_le": "2026-12-24T11:22+00:00",
+   "mots_cles": [
+    "opep",
+    "petrole"
+   ]
+  }
+ ],
+ "actualites_erreur": "",
+ "actualites_source": "Google News (édition Belgique, français), sélection automatique par mots-clés"
+}
