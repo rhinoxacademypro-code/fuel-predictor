@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-25T10:34:32+00:00",
+ "genere_le": "2026-12-26T09:59:58+00:00",
  "modele_version": "logit-iso-1.0",
  "produits": {
   "e10": {
@@ -492,14 +492,14 @@
        "n": 660
       },
       {
-       "annonce": 0.577,
-       "observe": 0.7,
-       "n": 210
+       "annonce": 0.578,
+       "observe": 0.697,
+       "n": 211
       },
       {
        "annonce": 0.715,
-       "observe": 0.694,
-       "n": 111
+       "observe": 0.7,
+       "n": 110
       }
      ],
      "par_annee": [
