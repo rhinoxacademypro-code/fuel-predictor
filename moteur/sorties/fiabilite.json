@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-26T09:59:58+00:00",
+ "genere_le": "2026-12-27T10:17:25+00:00",
  "modele_version": "logit-iso-1.0",
  "produits": {
   "e10": {
@@ -96,10 +96,10 @@
      ],
      "jours_incertains": 2452,
      "changements_reels": 595,
-     "brier_modele": 0.3257,
+     "brier_modele": 0.3258,
      "brier_naif": 0.4853,
      "brier_climatologie": 0.3922,
-     "gain_vs_climatologie_pct": 17.0,
+     "gain_vs_climatologie_pct": 16.9,
      "gain_vs_naif_pct": 32.9,
      "meilleur_que_references": true,
      "changements_reperes_pct": 13.1,
@@ -112,17 +112,17 @@
       {
        "annonce": 0.068,
        "observe": 0.094,
-       "n": 629
+       "n": 628
       },
       {
-       "annonce": 0.153,
+       "annonce": 0.152,
        "observe": 0.162,
        "n": 1094
       },
       {
        "annonce": 0.376,
        "observe": 0.448,
-       "n": 591
+       "n": 592
       },
       {
        "annonce": 0.567,
@@ -173,7 +173,7 @@
       },
       {
        "annee": 2026,
-       "gain_pct": 19.1,
+       "gain_pct": 19.0,
        "changements": 97
       }
      ]
@@ -185,15 +185,15 @@
      ],
      "jours_incertains": 2871,
      "changements_reels": 874,
-     "brier_modele": 0.3744,
+     "brier_modele": 0.3745,
      "brier_naif": 0.6088,
      "brier_climatologie": 0.4555,
      "gain_vs_climatologie_pct": 17.8,
      "gain_vs_naif_pct": 38.5,
      "meilleur_que_references": true,
      "changements_reperes_pct": 21.1,
-     "alertes": 291,
-     "alertes_justes_pct": 63.2,
+     "alertes": 292,
+     "alertes_justes_pct": 63.0,
      "alertes_sens_oppose_pct": 4.5,
      "jours_certains": 48,
      "jours_certains_dementis": 1,
@@ -210,13 +210,13 @@
       },
       {
        "annonce": 0.423,
-       "observe": 0.535,
-       "n": 525
+       "observe": 0.536,
+       "n": 524
       },
       {
        "annonce": 0.58,
-       "observe": 0.661,
-       "n": 345
+       "observe": 0.659,
+       "n": 346
       },
       {
        "annonce": 0.711,
@@ -262,7 +262,7 @@
       },
       {
        "annee": 2026,
-       "gain_pct": 19.5,
+       "gain_pct": 19.3,
        "changements": 140
       }
      ]
@@ -374,11 +374,11 @@
      ],
      "jours_incertains": 2452,
      "changements_reels": 593,
-     "brier_modele": 0.3262,
+     "brier_modele": 0.3263,
      "brier_naif": 0.4837,
      "brier_climatologie": 0.3915,
      "gain_vs_climatologie_pct": 16.7,
-     "gain_vs_naif_pct": 32.6,
+     "gain_vs_naif_pct": 32.5,
      "meilleur_que_references": true,
      "changements_reperes_pct": 13.7,
      "alertes": 132,
@@ -390,7 +390,7 @@
       {
        "annonce": 0.07,
        "observe": 0.095,
-       "n": 652
+       "n": 651
       },
       {
        "annonce": 0.169,
@@ -399,8 +399,8 @@
       },
       {
        "annonce": 0.393,
-       "observe": 0.483,
-       "n": 431
+       "observe": 0.481,
+       "n": 432
       },
       {
        "annonce": 0.564,
@@ -451,7 +451,7 @@
       },
       {
        "annee": 2026,
-       "gain_pct": 17.3,
+       "gain_pct": 17.2,
        "changements": 97
       }
      ]
@@ -463,15 +463,15 @@
      ],
      "jours_incertains": 2871,
      "changements_reels": 871,
-     "brier_modele": 0.3734,
+     "brier_modele": 0.3735,
      "brier_naif": 0.6068,
      "brier_climatologie": 0.4547,
-     "gain_vs_climatologie_pct": 17.9,
-     "gain_vs_naif_pct": 38.5,
+     "gain_vs_climatologie_pct": 17.8,
+     "gain_vs_naif_pct": 38.4,
      "meilleur_que_references": true,
      "changements_reperes_pct": 21.9,
-     "alertes": 298,
-     "alertes_justes_pct": 64.1,
+     "alertes": 299,
+     "alertes_justes_pct": 63.9,
      "alertes_sens_oppose_pct": 6.7,
      "jours_certains": 48,
      "jours_certains_dementis": 1,
@@ -488,18 +488,18 @@
       },
       {
        "annonce": 0.404,
-       "observe": 0.489,
-       "n": 660
+       "observe": 0.49,
+       "n": 659
       },
       {
-       "annonce": 0.578,
+       "annonce": 0.577,
        "observe": 0.697,
        "n": 211
       },
       {
        "annonce": 0.715,
-       "observe": 0.7,
-       "n": 110
+       "observe": 0.694,
+       "n": 111
       }
      ],
      "par_annee": [
@@ -540,7 +540,7 @@
       },
       {
        "annee": 2026,
-       "gain_pct": 17.7,
+       "gain_pct": 17.5,
        "changements": 140
       }
      ]
@@ -568,7 +568,7 @@
      ],
      "jours_incertains": 2003,
      "changements_reels": 386,
-     "brier_modele": 0.2784,
+     "brier_modele": 0.2785,
      "brier_naif": 0.3854,
      "brier_climatologie": 0.3324,
      "gain_vs_climatologie_pct": 16.2,
@@ -584,12 +584,12 @@
       {
        "annonce": 0.045,
        "observe": 0.081,
-       "n": 1009
+       "n": 1008
       },
       {
        "annonce": 0.169,
        "observe": 0.215,
-       "n": 664
+       "n": 665
       },
       {
        "annonce": 0.361,
@@ -657,7 +657,7 @@
      ],
      "jours_incertains": 2452,
      "changements_reels": 758,
-     "brier_modele": 0.3673,
+     "brier_modele": 0.3674,
      "brier_naif": 0.6183,
      "brier_climatologie": 0.4744,
      "gain_vs_climatologie_pct": 22.6,
@@ -677,13 +677,13 @@
       },
       {
        "annonce": 0.154,
-       "observe": 0.196,
-       "n": 754
+       "observe": 0.197,
+       "n": 753
       },
       {
        "annonce": 0.343,
-       "observe": 0.413,
-       "n": 489
+       "observe": 0.412,
+       "n": 490
       },
       {
        "annonce": 0.566,
@@ -734,7 +734,7 @@
       },
       {
        "annee": 2026,
-       "gain_pct": 30.0,
+       "gain_pct": 29.9,
        "changements": 140
       }
      ]
@@ -746,7 +746,7 @@
      ],
      "jours_incertains": 2871,
      "changements_reels": 1101,
-     "brier_modele": 0.4058,
+     "brier_modele": 0.4059,
      "brier_naif": 0.767,
      "brier_climatologie": 0.5347,
      "gain_vs_climatologie_pct": 24.1,
@@ -767,7 +767,7 @@
       {
        "annonce": 0.18,
        "observe": 0.232,
-       "n": 1274
+       "n": 1273
       },
       {
        "annonce": 0.387,
@@ -776,8 +776,8 @@
       },
       {
        "annonce": 0.559,
-       "observe": 0.639,
-       "n": 255
+       "observe": 0.637,
+       "n": 256
       },
       {
        "annonce": 0.822,
@@ -823,7 +823,7 @@
       },
       {
        "annee": 2026,
-       "gain_pct": 31.9,
+       "gain_pct": 31.8,
        "changements": 197
       }
      ]
