@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-31",
+ "genere_le": "2026-12-31T10:56:54+00:00",
+ "en_retard": true,
+ "prix": {
+  "e10": {
+   "nom": "Essence 95 E10",
+   "prix": 1.808,
+   "depuis": "2026-12-24",
+   "prochain": {
+    "date": "2027-01-01",
+    "prix": 1.804
+   }
+  },
+  "e98": {
+   "nom": "Essence 98 E5",
+   "prix": 1.888,
+   "depuis": "2026-12-24",
+   "prochain": {
+    "date": "2027-01-01",
+    "prix": 1.884
+   }
+  },
+  "b7": {
+   "nom": "Diesel B7",
+   "prix": 2.093,
+   "depuis": "2026-12-23",
+   "prochain": {
+    "date": "2027-01-01",
+    "prix": 2.027
+   }
+  }
+ },
+ "previsions": [
+  {
+   "emise_le": "2026-12-31T10:56:48+00:00",
+   "produit": "e10",
+   "horizon": 1,
+   "date_cible": "2027-01-01",
+   "prix_reference": 1.808,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "reel",
+   "p_baisse": 1.0,
+   "p_stable": 0.0,
+   "p_hausse": 0.0,
+   "scenario": -1,
+   "variation_estimee": -0.004,
+   "amplitude": 0.004,
+   "intervalle_bas": -0.004,
+   "intervalle_haut": -0.004,
+   "confiance": 1.0,
+   "explication": "Prix officiel déjà publié par le SPF : 1,804 €/L (−0,4 c/L)."
+  },
+  {
+   "emise_le": "2026-12-31T10:56:48+00:00",
+   "produit": "e10",
+   "horizon": 2,
+   "date_cible": "2027-01-02",
+   "prix_reference": 1.808,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "reel",
+   "p_baisse": 1.0,
+   "p_stable": 0.0,
+   "p_hausse": 0.0,
+   "scenario": -1,
+   "variation_estimee": -0.004,
+   "amplitude": 0.004,
+   "intervalle_bas": -0.004,
+   "intervalle_haut": -0.004,
+   "confiance": 1.0,
+   "explication": "Prix officiel déjà publié par le SPF : 1,804 €/L (−0,4 c/L)."
+  },
+  {
+   "emise_le": "2026-12-31T10:56:48+00:00",
+   "produit": "e10",
+   "horizon": 3,
+   "date_cible": "2027-01-03",
+   "prix_reference": 1.808,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "reel",
+   "p_baisse": 1.0,
+   "p_stable": 0.0,
+   "p_hausse": 0.0,
+   "scenario": -1,
+   "variation_estimee": -0.004,
+   "amplitude": 0.004,
+   "intervalle_bas": -0.004,
+   "intervalle_haut": -0.004,
+   "confiance": 1.0,
+   "explication": "Prix officiel déjà publié par le SPF : 1,804 €/L (−0,4 c/L)."
+  },
+  {
+   "emise_le": "2026-12-31T10:56:48+00:00",
+   "produit": "e98",
+   "horizon": 1,
+   "date_cible": "2027-01-01",
+   "prix_reference": 1.888,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "reel",
+   "p_baisse": 1.0,
+   "p_stable": 0.0,
+   "p_hausse": 0.0,
+   "scenario": -1,
+   "variation_estimee": -0.004,
+   "amplitude": 0.004,
+   "intervalle_bas": -0.004,
+   "intervalle_haut": -0.004,
+   "confiance": 1.0,
+   "explication": "Prix officiel déjà publié par le SPF : 1,884 €/L (−0,4 c/L)."
+  },
+  {
+   "emise_le": "2026-12-31T10:56:48+00:00",
+   "produit": "e98",
+   "horizon": 2,
+   "date_cible": "2027-01-02",
+   "prix_reference": 1.888,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "reel",
+   "p_baisse": 1.0,
+   "p_stable": 0.0,
+   "p_hausse": 0.0,
+   "scenario": -1,
+   "variation_estimee": -0.004,
+   "amplitude": 0.004,
+   "intervalle_bas": -0.004,
+   "intervalle_haut": -0.004,
+   "confiance": 1.0,
+   "explication": "Prix officiel déjà publié par le SPF : 1,884 €/L (−0,4 c/L)."
+  },
+  {
+   "emise_le": "2026-12-31T10:56:48+00:00",
+   "produit": "e98",
+   "horizon": 3,
+   "date_cible": "2027-01-03",
+   "prix_reference": 1.888,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "reel",
+   "p_baisse": 1.0,
+   "p_stable": 0.0,
+   "p_hausse": 0.0,
+   "scenario": -1,
+   "variation_estimee": -0.004,
+   "amplitude": 0.004,
+   "intervalle_bas": -0.004,
+   "intervalle_haut": -0.004,
+   "confiance": 1.0,
+   "explication": "Prix officiel déjà publié par le SPF : 1,884 €/L (−0,4 c/L)."
+  },
+  {
+   "emise_le": "2026-12-31T10:56:48+00:00",
+   "produit": "b7",
+   "horizon": 1,
+   "date_cible": "2027-01-01",
+   "prix_reference": 2.093,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "reel",
+   "p_baisse": 1.0,
+   "p_stable": 0.0,
+   "p_hausse": 0.0,
+   "scenario": -1,
+   "variation_estimee": -0.066,
+   "amplitude": 0.066,
+   "intervalle_bas": -0.066,
+   "intervalle_haut": -0.066,
+   "confiance": 1.0,
+   "explication": "Prix officiel déjà publié par le SPF : 2,027 €/L (−6,6 c/L)."
+  },
+  {
+   "emise_le": "2026-12-31T10:56:48+00:00",
+   "produit": "b7",
+   "horizon": 2,
+   "date_cible": "2027-01-02",
+   "prix_reference": 2.093,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "reel",
+   "p_baisse": 1.0,
+   "p_stable": 0.0,
+   "p_hausse": 0.0,
+   "scenario": -1,
+   "variation_estimee": -0.066,
+   "amplitude": 0.066,
+   "intervalle_bas": -0.066,
+   "intervalle_haut": -0.066,
+   "confiance": 1.0,
+   "explication": "Prix officiel déjà publié par le SPF : 2,027 €/L (−6,6 c/L)."
+  },
+  {
+   "emise_le": "2026-12-31T10:56:48+00:00",
+   "produit": "b7",
+   "horizon": 3,
+   "date_cible": "2027-01-03",
+   "prix_reference": 2.093,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "reel",
+   "p_baisse": 1.0,
+   "p_stable": 0.0,
+   "p_hausse": 0.0,
+   "scenario": -1,
+   "variation_estimee": -0.066,
+   "amplitude": 0.066,
+   "intervalle_bas": -0.066,
+   "intervalle_haut": -0.066,
+   "confiance": 1.0,
+   "explication": "Prix officiel déjà publié par le SPF : 2,027 €/L (−6,6 c/L)."
+  }
+ ],
+ "marche": [
+  {
+   "serie": "brent",
+   "nom": "Brent (baril)",
+   "unite": "USD/bbl",
+   "valeur": 87.03,
+   "date": "2026-12-30",
+   "precedent": 89.37,
+   "date_precedent": "2026-12-29",
+   "variation_pct": -2.62
+  },
+  {
+   "serie": "ho",
+   "nom": "Gasoil New York",
+   "unite": "USD/gal",
+   "valeur": 2.9876,
+   "date": "2026-12-30",
+   "precedent": 3.0788,
+   "date_precedent": "2026-12-29",
+   "variation_pct": -2.96
+  },
+  {
+   "serie": "rbob",
+   "nom": "Essence New York",
+   "unite": "USD/gal",
+   "valeur": 2.3985,
+   "date": "2026-12-30",
+   "precedent": 2.4194,
+   "date_precedent": "2026-12-29",
+   "variation_pct": -0.86
+  },
+  {
+   "serie": "eurusd",
+   "nom": "Euro en dollars",
+   "unite": "USD",
+   "valeur": 1.0597,
+   "date": "2026-12-30",
+   "precedent": 1.0662,
+   "date_precedent": "2026-12-29",
+   "variation_pct": -0.61
+  }
+ ],
+ "actualites": [
+  {
+   "titre": "Baisses de prix à la pompe pour le Nouvel An : le diesel tombe à son plus bas niveau depuis juillet, l’essence aussi moins chère",
+   "media": "RTL Info",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdnB2MnI5VXRGenFqWXdycnJBQXJLR2l0NW4tTnhzbDJmZVp1OTFqdXhRZ0VZc1AxY0Q3RnlfZFBpWHdnUUZNd19BR1lVcGlVa0R0NWwxSkY1MGpVWno5cXJqMHhpUEd2NGdvTkFuLXBNSFhqbWNPMEJHWXJpdTZEckN3Y2NaaFhYQzAxaE04UzVOVEVOUlVubWVWYjNRWW8zWGFsTXYyak1Nb3FkMlZWVk9JelFlVW5zNHpfMWdtRWRzOW9lbElYbW5qWQ?oc=5",
+   "publie_le": "2026-12-31T10:07+00:00",
+   "mots_cles": [
+    "diesel",
+    "a la pompe",
+    "essence"
+   ]
+  },
+  {
+   "titre": "Brent crude dr sp : «Trump rouvre la vanne des risques géopolitiques»… Le pétrole bondit (+5%), le marché redoutant de nouvelles frappes américaines contre l'Iran",
+   "media": "BFM Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQTENTaU9IRjZkb3hTWkhhM0I0T3Y0Wlh6YmdEZEpPa0NuTUFyMklYc3ZkZlhqY2gtTWRhOXEwd1FBbHRocGhTN0FJMEw4cUNhTUFIaWJtQnNSejNmYy01V1hBTW1DZlJBUno3bGRyU3g2RS1vRHR2VmxLd2QyQmY1WEhrUmotNmlVRmJOdnZJUzMtQ3I4VVJQT2lhYVpkZ3A0ck1yRmxoeXBwRFZocHRpMmtXbkhoZUNxVlNyMlFsb3pzdHhLNkdLaXkzSHJaRVZ4N3c0SDg2c3RvdGxtSlZhUGRrY2dCUmJqQ1E2eVU4dU1kLXViOEtaeVVaTTRTSW1pZVBSeTA5TEVIcEgzOHJMcnJtMVE5VFpUcFVBR0hfUjZCNFlSZWZ3UFFHdHMtazZIQjZ1Q2xmbzZ1SFFsUnFIeXY1cWhaOVlvS3JUWDhWTUs2Y1lt?oc=5",
+   "publie_le": "2026-12-31T09:14+00:00",
+   "mots_cles": [
+    "brent",
+    "petrole"
+   ]
+  },
+  {
+   "titre": "2027 démarre bien: le diesel perd 6,6 centimes, le mazout et l'essence également en baisse en Belgique (infographies)",
+   "media": "L'Avenir",
+   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNd3ktcEdaOGZ1Vld1anVHZlZHY0VxSzFkTVNQWGZENjJxOW9zX0dCczZRSk9IVGVPNEJ5Z2JHZHpGS2lGV3I0bm0tR3Z5bUoxM1NwQThqOENsNklPNVBXeTNyM3lnYzhSVkpvYUJTUDlHWVhPTXh4OFFEV2E5ZXdDYVdVMWxDalRreTlDZm5SNmc3bkhTRkhzLVR6cFJQMEtsMjZmcktzQ3RuZ0VoanUxaWdwVEtGTkhDblRSY1QyV2hlRzEtR0dZeHAwcEFNdGtaQzhnM25XRnE1aS1KTDZRYXVRMmE3cGw2NlhEdV9zQk1TVDA4Qm5TSFlEdVJ0Q0VURWlVNm45c2xIY1ItaV94RVdpRQ?oc=5",
+   "publie_le": "2026-12-31T08:15+00:00",
+   "mots_cles": [
+    "diesel",
+    "essence"
+   ]
+  },
+  {
+   "titre": "Carburant : du diesel coloré de St.Eustache pour prévenir une rupture d’approvisionnement",
+   "media": "Le Journal de Saint-Barth",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeU41a0ROc2tKbE9KWi0zcXFxaWhfNnZrX2lzbzhsX3F5VTB4WlEtVzNlbmdDbkxQX2dkalo5TGg0QUVBNVcwSVZKR0djVXVaQmpIdjVlYmt6alhRVE40TWRpLUFFYzc3dUg3MXB6bGxKRl9adkNLUlBWQXBMbXBVYXRFZ1JQYVVsNkpKeDF2RVV5TWdTTXZSX3dxamZDenppTXpUWFZNUjRSTXlHTkwzVHJHOEVGQ0FZWjlFSjhaSjJqc1MwRm5ObUVKUDE5b0RheWNEN3VxdWsyVS1rVW1tYTBFMVR6Xy1QY3c?oc=5",
+   "publie_le": "2026-12-30T18:38+00:00",
+   "mots_cles": [
+    "carburant",
+    "diesel"
+   ]
+  },
+  {
+   "titre": "Les exportations chinoises de diesel devraient bondir en janvier, tandis que celles d’essence devraient reculer, selon des sources",
+   "media": "Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVE1ya2dQRWd3M3BLWUFyaFdJV0pYMXJEZjRtX2lMVG9SZ1RaenMwS1FndTkwMXFNNG1NdnlFX3lidjJZdjNtOWdhQWlheHlaT0h2T3F2NVY0RzZYRFZlcGVFOGJRa0I0c1lWZkU2LVJtYl9MX1R4Y2JyZllsblNaRkVyaHNPNHJRZUhxMUc4RDhLQUVTdUJzWjJKbm93X0FHV05XUDVmMmVqeG9iSEwzdm0yX3d6YTBNUEsxNElkOVFsVmIxSUlzNUZseVFaaFkxNGpQWUYtdWtrZHFlR0xMT08wekFENzA5M1V2RnNLZw?oc=5",
+   "publie_le": "2026-12-30T09:07+00:00",
+   "mots_cles": [
+    "diesel",
+    "essence"
+   ]
+  }
+ ],
+ "actualites_erreur": "",
+ "actualites_source": "Google News (édition Belgique, français), sélection automatique par mots-clés"
+}
