@@ -1,0 +1,303 @@
+{
+ "date": "2027-01-02",
+ "genere_le": "2027-01-02T10:24:39+00:00",
+ "en_retard": true,
+ "prix": {
+  "e10": {
+   "nom": "Essence 95 E10",
+   "prix": 1.804,
+   "depuis": "2027-01-01",
+   "prochain": null
+  },
+  "e98": {
+   "nom": "Essence 98 E5",
+   "prix": 1.884,
+   "depuis": "2027-01-01",
+   "prochain": null
+  },
+  "b7": {
+   "nom": "Diesel B7",
+   "prix": 2.027,
+   "depuis": "2027-01-01",
+   "prochain": null
+  }
+ },
+ "previsions": [
+  {
+   "emise_le": "2027-01-02T10:24:33+00:00",
+   "produit": "e10",
+   "horizon": 1,
+   "date_cible": "2027-01-03",
+   "prix_reference": 1.804,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (samedi 2 janvier : samedi). Le prix restera 1,804 €/L."
+  },
+  {
+   "emise_le": "2027-01-02T10:24:33+00:00",
+   "produit": "e10",
+   "horizon": 2,
+   "date_cible": "2027-01-04",
+   "prix_reference": 1.804,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (samedi 2 janvier : samedi ; dimanche 3 janvier : dimanche). Le prix restera 1,804 €/L."
+  },
+  {
+   "emise_le": "2027-01-02T10:24:33+00:00",
+   "produit": "e10",
+   "horizon": 3,
+   "date_cible": "2027-01-05",
+   "prix_reference": 1.804,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.0251,
+   "p_stable": 0.8745,
+   "p_hausse": 0.1003,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.0332,
+   "confiance": 0.8745,
+   "explication": "Depuis le dernier changement (vendredi 1 janvier), la cotation essence RBOB New York convertie en euros a varié de +2,6 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (87 %). Risque de hausse : 10 %."
+  },
+  {
+   "emise_le": "2027-01-02T10:24:33+00:00",
+   "produit": "e98",
+   "horizon": 1,
+   "date_cible": "2027-01-03",
+   "prix_reference": 1.884,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (samedi 2 janvier : samedi). Le prix restera 1,884 €/L."
+  },
+  {
+   "emise_le": "2027-01-02T10:24:33+00:00",
+   "produit": "e98",
+   "horizon": 2,
+   "date_cible": "2027-01-04",
+   "prix_reference": 1.884,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (samedi 2 janvier : samedi ; dimanche 3 janvier : dimanche). Le prix restera 1,884 €/L."
+  },
+  {
+   "emise_le": "2027-01-02T10:24:33+00:00",
+   "produit": "e98",
+   "horizon": 3,
+   "date_cible": "2027-01-05",
+   "prix_reference": 1.884,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.0216,
+   "p_stable": 0.8767,
+   "p_hausse": 0.1017,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "amplitude": 0.035,
+   "confiance": 0.8767,
+   "explication": "Depuis le dernier changement (vendredi 1 janvier), la cotation essence RBOB New York convertie en euros a varié de +2,6 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (88 %). Risque de hausse : 10 %."
+  },
+  {
+   "emise_le": "2027-01-02T10:24:33+00:00",
+   "produit": "b7",
+   "horizon": 1,
+   "date_cible": "2027-01-03",
+   "prix_reference": 2.027,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (samedi 2 janvier : samedi). Le prix restera 2,027 €/L."
+  },
+  {
+   "emise_le": "2027-01-02T10:24:33+00:00",
+   "produit": "b7",
+   "horizon": 2,
+   "date_cible": "2027-01-04",
+   "prix_reference": 2.027,
+   "modele_version": "logit-iso-1.0",
+   "certain": true,
+   "statut": "previsionnel",
+   "p_baisse": 0.0,
+   "p_stable": 1.0,
+   "p_hausse": 0.0,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "amplitude": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0,
+   "confiance": 1.0,
+   "explication": "Aucun calcul du SPF possible avant cette date (samedi 2 janvier : samedi ; dimanche 3 janvier : dimanche). Le prix restera 2,027 €/L."
+  },
+  {
+   "emise_le": "2027-01-02T10:24:33+00:00",
+   "produit": "b7",
+   "horizon": 3,
+   "date_cible": "2027-01-05",
+   "prix_reference": 2.027,
+   "modele_version": "logit-iso-1.0",
+   "certain": false,
+   "statut": "previsionnel",
+   "p_baisse": 0.0111,
+   "p_stable": 0.6723,
+   "p_hausse": 0.3166,
+   "scenario": 0,
+   "variation_estimee": 0.0,
+   "intervalle_bas": 0.0,
+   "intervalle_haut": 0.0556,
+   "amplitude": 0.0426,
+   "confiance": 0.6723,
+   "explication": "Depuis le dernier changement (vendredi 1 janvier), la cotation diesel/fioul New York convertie en euros a varié de +3,6 c/L. L'écart reste sous le seuil qui déclenche un ajustement : le plus probable est un prix inchangé (67 %). Risque de hausse : 32 %."
+  }
+ ],
+ "marche": [
+  {
+   "serie": "brent",
+   "nom": "Brent (baril)",
+   "unite": "USD/bbl",
+   "valeur": 90.33,
+   "date": "2026-12-31",
+   "precedent": 87.03,
+   "date_precedent": "2026-12-30",
+   "variation_pct": 3.79
+  },
+  {
+   "serie": "ho",
+   "nom": "Gasoil New York",
+   "unite": "USD/gal",
+   "valeur": 3.1286,
+   "date": "2026-12-31",
+   "precedent": 2.9876,
+   "date_precedent": "2026-12-30",
+   "variation_pct": 4.72
+  },
+  {
+   "serie": "rbob",
+   "nom": "Essence New York",
+   "unite": "USD/gal",
+   "valeur": 2.4996,
+   "date": "2026-12-31",
+   "precedent": 2.3985,
+   "date_precedent": "2026-12-30",
+   "variation_pct": 4.22
+  },
+  {
+   "serie": "eurusd",
+   "nom": "Euro en dollars",
+   "unite": "USD",
+   "valeur": 1.0585,
+   "date": "2026-12-31",
+   "precedent": 1.0597,
+   "date_precedent": "2026-12-30",
+   "variation_pct": -0.11
+  }
+ ],
+ "actualites": [
+  {
+   "titre": "Cours du pétrole aujourd’hui : Brent à 90,33 $, frappes sur l’Iran avant la réouverture",
+   "media": "FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0cxNVBUcmdjMUN4ZHVUUVF5VEtKNVhLOVVJSURmU3NvV0UtaUtlUUZEbTI0VnZKV3ZXcy1nUE1idEI1VzdCX25ySjFDdWNqcWlDSEQtUkYyRTZzbWM4TUEzNkRCREhPcm5FVnZaR1FSX3pYN1RYNi1oYnRwUGFxU2x0cDBmZjZP?oc=5",
+   "publie_le": "2027-01-02T09:55+00:00",
+   "mots_cles": [
+    "brent",
+    "petrole"
+   ]
+  },
+  {
+   "titre": "\"Le baril de pétrole peut dépasser les 100 dollars à partir de lundi\", alerte le colonel Peer de Jong",
+   "media": "RMC",
+   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZU0xUzRMZUhjeWNEYlJCbXlqUjMzZkFOWXdScGdHWEZPNWQwYnhSRGF6Z2ptYlFuUkJmRHd5V2hpNE5YRlIwOC1ObEpSNlBFX0YySWdvWWQ2dEVzMXc1UjVLNFloNFRTbjlGYWRNVzlGSkg1TUJlQXE1b3h2TExBSnFrcVROVVRtUTJjb0xXZ3NnQVJIMnFEd0RNbnBEUlFTVkVBdHBYcDc0YzE1MGgxdFE5eElyOVhUWjZSLWZvRHhoQ1R2YUR1aTYyb0pOOTZ3eE5ybzFid0FJQThSeTQtUE5VdFFYV0FJaUVrUkJNQUlqQ0FQWExuemhtVlpLOWJtWHh1U25GVldiSldPcjk4anFsRQ?oc=5",
+   "publie_le": "2027-01-02T07:51+00:00",
+   "mots_cles": [
+    "baril",
+    "petrole"
+   ]
+  },
+  {
+   "titre": "Raffinerie : après Dangote, un autre milliardaire vise un projet de 200 000 barils/jour en 2027",
+   "media": "La Nouvelle Tribune",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3M1cTV2N2xDYlYxTjg2dnY4YUxiZ1p4aXJCc19nY1VJY2xLdWNJbU1rclBBTlBhRVhvQ3Jwa1A1Q2V4YkxIS0JLZDRpZW9IR2EwVUoxRnNZamRMcXVoRUgzSmZaS1JXMDFjRnRiRDIxRi1MSjlxeFJHQkRYZ3gzNW50Qjl1VDBzTlFNbUNLc0pwUmxnaTBuWVlxN3F6WTR2dE4wazJiY2c3TXNwR1lQMlowZGNfUWNURlNrcTRJTmlNLURvM3lzT0RHdWg?oc=5",
+   "publie_le": "2027-01-01T12:28+00:00",
+   "mots_cles": [
+    "baril",
+    "raffiner"
+   ]
+  },
+  {
+   "titre": "L’Inde ramène à zéro la taxe exceptionnelle sur les exportations de diesel",
+   "media": "Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbXp6MHpjOERDZnFVa2VYUzA0OGlKTFdoclFNWmY1a0g4NldmdHdIaXdWUGFZX1lDYzVGTUtfWjhYT1otRl85SElEWXFzNHJnVWE0SVIyOWZRbVNnYUtjc1c3elBSdVpfLThOTDJObVNOM09icmttaU5sSnkwTUk5c05WODBEdWVkdmlqLTNrbFRYQmpJdmpGb0NjeVpzUGZuSE85X04tNlFOYXl3ZmNHQWszVU5KVkllYlJaWDBjOVVZVTFmUjh3VG1URU44SDR5?oc=5",
+   "publie_le": "2027-01-01T11:17+00:00",
+   "mots_cles": [
+    "diesel"
+   ]
+  },
+  {
+   "titre": "Belgique : les prix maximums de l’essence et du diesel au 1er janvier 2027",
+   "media": "Libnanews",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOEdVaHJ2dkhKbnpuMEtFSDBMU21rV3lKeXBuU0Q2bDNsb0tZaTM5dE9FMGVsUmpjWGVYWkpBUHdHbFZnQWRDbktSWG1FVmJqT3pjTFFncDFadFZweVJDWWxWQzZPRkQxVmZya21ESGlJMDdSVll5RmlhUjhaMmJkdFZDMzRta0ZYOUpNbmhHdE81X09ScjVGNm9R?oc=5",
+   "publie_le": "2027-01-01T10:31+00:00",
+   "mots_cles": [
+    "prix maximum",
+    "diesel",
+    "essence"
+   ]
+  }
+ ],
+ "actualites_erreur": "",
+ "actualites_source": "Google News (édition Belgique, français), sélection automatique par mots-clés"
+}
